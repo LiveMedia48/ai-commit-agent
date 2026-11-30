@@ -1,56 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="title desc">
-<title id="title">AI Commit Agent walking robot</title>
-<desc id="desc">A friendly neon robot walks across a futuristic blue and purple gradient background.</desc>
+<title id="title">AI Commit Agent walking robot</title><desc id="desc">A friendly humanoid robot walks at a steady pace with alternating legs, bending knees and opposite arm swings.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B2B"/><stop offset=".52" stop-color="#17105A"/><stop offset="1" stop-color="#071D42"/></linearGradient>
-  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF"/><stop offset=".48" stop-color="#A8D8FF"/><stop offset="1" stop-color="#526DFF"/></linearGradient>
-  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00F5FF"/><stop offset="1" stop-color="#6B5CFF"/></linearGradient>
-  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070B2B"/><stop offset=".55" stop-color="#21105C"/><stop offset="1" stop-color="#071D42"/></linearGradient>
+ <linearGradient id="shell" x2="1" y2="1"><stop stop-color="#FFF"/><stop offset=".5" stop-color="#B8E8FF"/><stop offset="1" stop-color="#6478FF"/></linearGradient>
+ <linearGradient id="trim"><stop stop-color="#00F5FF"/><stop offset="1" stop-color="#A855F7"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <rect width="900" height="320" rx="24" fill="url(#bg)"/>
-<g opacity=".24" stroke="#36DFFF" stroke-width="1"><path d="M0 260H900M0 280H900M0 300H900M70 0V320M150 0V320M230 0V320M310 0V320M390 0V320M470 0V320M550 0V320M630 0V320M710 0V320M790 0V320M870 0V320"/></g>
-<g fill="none" stroke="#8B5CFF" stroke-width="2" opacity=".8"><path d="M38 65h120l22 22M742 48h110l18 18M770 250h90l20-20"/></g>
-<g transform="translate(0 0)">
- <ellipse cx="450" cy="278" rx="170" ry="17" fill="#00D9FF" opacity=".16" filter="url(#glow)"/>
- <path d="M300 278H600" stroke="#00E5FF" stroke-width="3" opacity=".8" filter="url(#glow)"/>
- <g transform="translate(0 0)">
-  <g>
-   <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="0.7s" repeatCount="indefinite"/>
-   <g transform="translate(0 0)">
-    <path d="M406 190L394 222" stroke="#A8D8FF" stroke-width="22" stroke-linecap="round"/>
-    <g>
-     <animateTransform attributeName="transform" type="rotate" values="-28 394 222;25 394 222;-28 394 222" dur="0.7s" repeatCount="indefinite"/>
-     <path d="M394 220L376 260" stroke="url(#metal)" stroke-width="24" stroke-linecap="round"/>
-     <path d="M376 260l-19 5" stroke="#00E5FF" stroke-width="9" stroke-linecap="round"/>
-    </g>
-    <path d="M492 190L506 222" stroke="#A8D8FF" stroke-width="22" stroke-linecap="round"/>
-    <g>
-     <animateTransform attributeName="transform" type="rotate" values="25 506 222;-28 506 222;25 506 222" dur="0.7s" repeatCount="indefinite"/>
-     <path d="M506 220L526 258" stroke="url(#metal)" stroke-width="24" stroke-linecap="round"/>
-     <path d="M526 258l20 4" stroke="#00E5FF" stroke-width="9" stroke-linecap="round"/>
-    </g>
-    <rect x="385" y="125" width="130" height="92" rx="35" fill="url(#metal)" stroke="#E5F7FF" stroke-width="3"/>
-    <rect x="400" y="142" width="100" height="58" rx="24" fill="#07102D" stroke="#00DFFF" stroke-width="2" filter="url(#glow)"/>
-    <g fill="#00F5FF" filter="url(#glow)"><path d="M418 169q10-15 20 0" fill="none" stroke="#00F5FF" stroke-width="5" stroke-linecap="round"/><path d="M462 169q10-15 20 0" fill="none" stroke="#00F5FF" stroke-width="5" stroke-linecap="round"/></g>
-    <path d="M435 184q15 12 30 0" fill="none" stroke="#6DFAFF" stroke-width="3" stroke-linecap="round"/>
-    <rect x="442" y="112" width="16" height="13" rx="6" fill="#00E5FF"/>
-    <circle cx="450" cy="108" r="7" fill="#8B5CFF" filter="url(#glow)"/>
-    <path d="M385 153h-13v28h13M515 153h13v28h-13" fill="none" stroke="#00DFFF" stroke-width="7" stroke-linecap="round"/>
-    <rect x="415" y="210" width="70" height="12" rx="6" fill="#00E5FF" opacity=".9"/>
-   </g>
-  </g>
+<g opacity=".2" stroke="#42DFFF"><path d="M0 260H900M0 284H900M0 308H900M70 0V320M150 0V320M230 0V320M310 0V320M390 0V320M470 0V320M550 0V320M630 0V320M710 0V320M790 0V320M870 0V320"/></g>
+<g fill="none" stroke="#9B65FF" stroke-width="2"><path d="M38 65h120l22 22M742 48h110l18 18M770 245h90l20-20"/></g>
+<ellipse cx="450" cy="278" rx="74" ry="11" fill="#00DFFF" opacity=".22" filter="url(#glow)"/><path d="M330 278H570" stroke="#00E5FF" stroke-width="3" opacity=".65"/>
+<!-- legs: alternating hip swing; knees flex during the back swing -->
+<g transform="translate(438 204)">
+ <animateTransform attributeName="transform" type="translate" values="438 204;438 204;438 204" dur="1.2s" repeatCount="indefinite"/>
+ <g>
+  <animateTransform attributeName="transform" type="rotate" values="-25;25;-25" dur="1.2s" repeatCount="indefinite"/>
+  <path d="M0 0L0 34" stroke="#8BBEFF" stroke-width="20" stroke-linecap="round"/>
+  <circle cy="34" r="9" fill="#00DFFF" stroke="#EAFBFF" stroke-width="2"/>
+  <g transform="translate(0 34)"><animateTransform attributeName="transform" type="rotate" values="0;28;0" dur="1.2s" repeatCount="indefinite"/><path d="M0 0L7 35" stroke="url(#shell)" stroke-width="17" stroke-linecap="round"/><path d="M7 35l-12 7h-16q-5 0-4-6l5-8" fill="#A9DFFF" stroke="#00DFFF" stroke-width="3" stroke-linejoin="round"/></g>
  </g>
 </g>
-<g font-family="monospace" fill="#EAFBFF">
- <text x="52" y="112" font-size="27" font-weight="700" fill="#49EFFF" filter="url(#glow)">AI COMMIT AGENT</text>
- <text x="54" y="145" font-size="15" fill="#B8C8FF">AUTONOMOUS COMMIT WORKFLOW</text>
- <text x="54" y="185" font-size="13" fill="#7FFFE3">● SYSTEM ONLINE</text>
- <text x="54" y="210" font-size="13" fill="#B7A5FF">● ANALYZING GIT DIFF</text>
- <text x="54" y="235" font-size="13" fill="#FF8CE8">● GENERATING MESSAGE</text>
- <text x="650" y="112" font-size="17" font-weight="700" fill="#49EFFF">ONE SKILL.</text>
- <text x="650" y="139" font-size="17" font-weight="700" fill="#B79AFF">MULTIPLE AGENTS.</text>
- <text x="650" y="178" font-size="13" fill="#D8E7FF">CLAUDE · CURSOR · CODEX</text>
- <text x="650" y="200" font-size="13" fill="#D8E7FF">COPILOT · GEMINI</text>
+<g transform="translate(462 204)">
+ <g><animateTransform attributeName="transform" type="rotate" values="25;-25;25" dur="1.2s" repeatCount="indefinite"/>
+  <path d="M0 0L0 34" stroke="#B5DFFF" stroke-width="21" stroke-linecap="round"/><circle cy="34" r="10" fill="#00DFFF" stroke="#FFF" stroke-width="2"/>
+  <g transform="translate(0 34)"><animateTransform attributeName="transform" type="rotate" values="28;0;28" dur="1.2s" repeatCount="indefinite"/><path d="M0 0L-7 35" stroke="url(#shell)" stroke-width="18" stroke-linecap="round"/><path d="M-7 35l12 7h16q5 0 4-6l-5-8" fill="#D8F2FF" stroke="#00DFFF" stroke-width="3" stroke-linejoin="round"/></g>
+ </g>
 </g>
-<circle cx="450" cy="278" r="7" fill="#00F5FF"><animate attributeName="opacity" values=".3;1;.3" dur="1s" repeatCount="indefinite"/></circle>
+<!-- torso and head bounce slightly with each step -->
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 -3;0 0" dur="1.2s" repeatCount="indefinite"/>
+ <!-- arms swing opposite to legs -->
+ <g transform="translate(407 143)"><animateTransform attributeName="transform" type="rotate" values="18; -18;18" dur="1.2s" repeatCount="indefinite"/><path d="M0 0L-10 42" stroke="#7DA9FF" stroke-width="17" stroke-linecap="round"/><circle cx="-10" cy="42" r="9" fill="#00DFFF"/><path d="M-10 42L-1 72" stroke="url(#shell)" stroke-width="15" stroke-linecap="round"/><path d="M-1 72l8 4" stroke="#00EFFF" stroke-width="8" stroke-linecap="round"/></g>
+ <g transform="translate(493 143)"><animateTransform attributeName="transform" type="rotate" values="-18;18;-18" dur="1.2s" repeatCount="indefinite"/><path d="M0 0L10 42" stroke="#B5DFFF" stroke-width="18" stroke-linecap="round"/><circle cx="10" cy="42" r="9" fill="#00DFFF"/><path d="M10 42L1 72" stroke="url(#shell)" stroke-width="16" stroke-linecap="round"/><path d="M1 72l-8 4" stroke="#00EFFF" stroke-width="8" stroke-linecap="round"/></g>
+ <path d="M415 126Q415 117 427 117H473Q485 117 485 129L490 195Q490 207 478 210H422Q410 207 410 195Z" fill="url(#shell)" stroke="#E8FAFF" stroke-width="3"/>
+ <rect x="424" y="145" width="52" height="43" rx="10" fill="#101A48" stroke="#00E5FF" stroke-width="2" filter="url(#glow)"/><path d="M435 164h10m10 0h10" stroke="#00F5FF" stroke-width="5" stroke-linecap="round"/><path d="M438 177q12 9 24 0" fill="none" stroke="#8BFFFF" stroke-width="3" stroke-linecap="round"/><rect x="437" y="193" width="26" height="8" rx="4" fill="url(#trim)"/>
+ <rect x="441" y="108" width="18" height="15" rx="6" fill="#70CFFF"/><rect x="405" y="54" width="90" height="66" rx="23" fill="url(#shell)" stroke="#EAFBFF" stroke-width="3"/><rect x="415" y="66" width="70" height="43" rx="15" fill="#091536" stroke="#00E5FF" stroke-width="2" filter="url(#glow)"/><g fill="#00F5FF" filter="url(#glow)"><ellipse cx="435" cy="85" rx="6" ry="9"/><ellipse cx="465" cy="85" rx="6" ry="9"/></g><path d="M440 99q10 6 20 0" fill="none" stroke="#7CFFFF" stroke-width="2.5" stroke-linecap="round"/><path d="M450 54V42" stroke="#A9DFFF" stroke-width="5" stroke-linecap="round"/><circle cx="450" cy="37" r="7" fill="#FF63E6" stroke="#FFF" stroke-width="2" filter="url(#glow)"/><path d="M405 77h-9v24h9M495 77h9v24h-9" fill="#718EFF" stroke="#00E5FF" stroke-width="3"/>
+</g>
+<g font-family="monospace" fill="#EAFBFF"><text x="52" y="112" font-size="27" font-weight="700" fill="#49EFFF" filter="url(#glow)">AI COMMIT AGENT</text><text x="54" y="145" font-size="15" fill="#B8C8FF">AUTONOMOUS COMMIT WORKFLOW</text><text x="54" y="185" font-size="13" fill="#7FFFE3">● SYSTEM ONLINE</text><text x="54" y="210" font-size="13" fill="#B7A5FF">● ANALYZING GIT DIFF</text><text x="54" y="235" font-size="13" fill="#FF8CE8">● GENERATING MESSAGE</text><text x="650" y="112" font-size="17" font-weight="700" fill="#49EFFF">ONE SKILL.</text><text x="650" y="139" font-size="17" font-weight="700" fill="#B79AFF">MULTIPLE AGENTS.</text><text x="650" y="178" font-size="13" fill="#D8E7FF">CLAUDE · CURSOR · CODEX</text><text x="650" y="200" font-size="13" fill="#D8E7FF">COPILOT · GEMINI</text></g>
+<circle cx="450" cy="278" r="5" fill="#00F5FF" filter="url(#glow)"><animate attributeName="opacity" values=".25;1;.25" dur="1s" repeatCount="indefinite"/></circle>
 </svg>
