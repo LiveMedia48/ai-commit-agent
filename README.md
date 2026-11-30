@@ -1,7 +1,11 @@
 # AI Commit Agent 🤖
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=AI+Commit+Agent+%7C+System+Online;Analyzing+Git+Changes...;Detecting+Change+Type...;Generating+Clean+Commit+Messages;One+Skill.+Multiple+AI+Agents." alt="AI Commit Agent animated typing banner" />
+  <img src="assets/ai-robot-walk.svg" alt="Animated AI Commit Agent robot walking" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=650&color=00E5FF&center=true&vCenter=true&width=720&lines=AI+COMMIT+AGENT+%7C+SYSTEM+ONLINE;SCANNING+GIT+CHANGES...;CLASSIFYING+CODE+UPDATES...;GENERATING+SMART+COMMIT+MESSAGES;ONE+SKILL.+MULTIPLE+AI+AGENTS." alt="Animated AI agent status" />
 </p>
 
 <p align="center">
@@ -35,9 +39,13 @@ No LiveMedia48 API key or extra runtime dependency is required. The AI agent you
 ## ⚡ AI Workflow
 
 <p align="center">
-  <img src="https://img.shields.io/badge/01-READ_GIT_DIFF-0EA5E9?style=for-the-badge" alt="Read Git diff" />
-  <img src="https://img.shields.io/badge/02-ANALYZE_CHANGES-6366F1?style=for-the-badge" alt="Analyze changes" />
-  <img src="https://img.shields.io/badge/03-CLASSIFY_TYPE-8B5CF6?style=for-the-badge" alt="Classify change" />
+  <img src="assets/ai-workflow.svg" alt="Animated AI workflow: Git diff, analysis, classification and commit message" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/01-READ_GIT_DIFF-00D9FF?style=for-the-badge" alt="Read Git diff" />
+  <img src="https://img.shields.io/badge/02-ANALYZE_CHANGES-7C3AED?style=for-the-badge" alt="Analyze changes" />
+  <img src="https://img.shields.io/badge/03-CLASSIFY_TYPE-EC4899?style=for-the-badge" alt="Classify change" />
   <img src="https://img.shields.io/badge/04-GENERATE_MESSAGE-10B981?style=for-the-badge" alt="Generate message" />
 </p>
 
@@ -144,6 +152,8 @@ feat(auth): add JWT token refresh endpoint
 | `.agents/skills/ai-commit/` | OpenAI Codex and compatible agents |
 | `.github/skills/ai-commit/` | GitHub Copilot |
 | `.gemini/skills/ai-commit/` | Gemini CLI |
+| `assets/ai-robot-walk.svg` | Animated walking AI robot banner |
+| `assets/ai-workflow.svg` | Animated AI commit workflow |
 | `examples/sample-output.md` | Sample diffs and generated messages |
 | `LICENSE` | MIT license |
 
