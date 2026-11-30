@@ -1,6 +1,24 @@
 # AI Commit Agent 🤖
 
-**Stop writing bad commit messages. Let AI do it.**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=AI+Commit+Agent+%7C+System+Online;Analyzing+Git+Changes...;Detecting+Change+Type...;Generating+Clean+Commit+Messages;One+Skill.+Multiple+AI+Agents." alt="AI Commit Agent animated typing banner" />
+</p>
+
+<p align="center">
+  <strong>Stop writing bad commit messages. Let AI do it.</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI_AGENT-READY-00D4FF?style=for-the-badge&logo=probot&logoColor=white" alt="AI Agent Ready" />
+  <img src="https://img.shields.io/badge/CONVENTIONAL_COMMITS-SUPPORTED-7C3AED?style=for-the-badge" alt="Conventional Commits supported" />
+  <img src="https://img.shields.io/badge/LICENSE-MIT-22C55E?style=for-the-badge" alt="MIT License" />
+</p>
+
+<p align="center">
+  <code>GIT DIFF</code> &nbsp;⟶&nbsp; <code>AI ANALYSIS</code> &nbsp;⟶&nbsp; <code>CHANGE DETECTION</code> &nbsp;⟶&nbsp; <code>COMMIT MESSAGE</code>
+</p>
+
+---
 
 AI Commit Agent is a lightweight, portable Agent Skill that analyzes Git changes and generates clean, concise Conventional Commit messages. It is designed for Claude Code, Cursor, OpenAI Codex, GitHub Copilot, Gemini CLI, and other compatible AI agents.
 
@@ -13,6 +31,26 @@ No LiveMedia48 API key or extra runtime dependency is required. The AI agent you
 - Make code reviews and debugging easier
 - Keep commit messages concise and meaningful
 - Reuse the same workflow across supported AI coding agents
+
+## ⚡ AI Workflow
+
+<p align="center">
+  <img src="https://img.shields.io/badge/01-READ_GIT_DIFF-0EA5E9?style=for-the-badge" alt="Read Git diff" />
+  <img src="https://img.shields.io/badge/02-ANALYZE_CHANGES-6366F1?style=for-the-badge" alt="Analyze changes" />
+  <img src="https://img.shields.io/badge/03-CLASSIFY_TYPE-8B5CF6?style=for-the-badge" alt="Classify change" />
+  <img src="https://img.shields.io/badge/04-GENERATE_MESSAGE-10B981?style=for-the-badge" alt="Generate message" />
+</p>
+
+```text
+┌──────────────────────────────────────────────────────────┐
+│  AI COMMIT AGENT                                  ONLINE  │
+├──────────────────────────────────────────────────────────┤
+│  [✓] Reading staged Git changes                           │
+│  [✓] Analyzing modified files                              │
+│  [✓] Detecting change type and scope                       │
+│  [✓] Generating Conventional Commit message               │
+└──────────────────────────────────────────────────────────┘
+```
 
 ## 🚀 Quick Start
 
@@ -77,10 +115,24 @@ It then classifies the change, selects a suitable scope, and returns a Conventio
 
 **User:** Commit these changes
 
-**Agent:**
+**AI Commit Agent:**
 ```text
 feat(auth): add JWT token refresh endpoint
 ```
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=22C55E&center=true&vCenter=true&width=520&lines=%3E+Commit+message+generated+successfully.;%3E+Clean.+Consistent.+Conventional." alt="Animated generated status" />
+</p>
+
+## 🌐 Multi-Agent Support
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude_Code-CC785C?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" />
+  <img src="https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI Codex" />
+  <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+  <img src="https://img.shields.io/badge/Gemini_CLI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini CLI" />
+</p>
 
 ## 📦 What's Inside
 
@@ -109,3 +161,7 @@ PRs are welcome! Improve the instructions, add examples, or suggest support for 
 ## 📜 License
 
 MIT © LiveMedia48
+
+<p align="center">
+  <sub>⚡ Powered by your AI coding agent · Built for cleaner Git history</sub>
+</p>
