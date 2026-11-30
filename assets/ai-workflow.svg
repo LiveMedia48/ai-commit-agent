@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-labelledby="t">
+<title id="t">Animated AI commit workflow</title>
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#00D9FF"/><stop offset=".5" stop-color="#8B5CFF"/><stop offset="1" stop-color="#FF4FD8"/></linearGradient><filter id="f"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="900" height="150" rx="20" fill="#090D2B" stroke="#303B8C"/>
+<g font-family="monospace" font-size="17" font-weight="700" text-anchor="middle">
+<g fill="#0C204A" stroke="#00D9FF" stroke-width="2"><rect x="25" y="43" width="180" height="64" rx="14"/><rect x="250" y="43" width="180" height="64" rx="14"/><rect x="475" y="43" width="180" height="64" rx="14"/><rect x="700" y="43" width="175" height="64" rx="14"/></g>
+<g fill="#E9F8FF"><text x="115" y="82">GIT DIFF</text><text x="340" y="82">AI ANALYSIS</text><text x="565" y="82">CLASSIFY</text><text x="787" y="82">COMMIT</text></g>
+</g>
+<g stroke="url(#g)" stroke-width="4" fill="none" filter="url(#f)"><path d="M207 75h38M432 75h38M657 75h38"><animate attributeName="stroke-dasharray" values="0 45;45 0" dur="1.2s" repeatCount="indefinite"/></path></g>
+<circle r="7" fill="#FFF" filter="url(#f)"><animateMotion dur="3.6s" repeatCount="indefinite" path="M115 25H340H565H787"/></circle>
+<rect x="25" y="124" width="850" height="3" rx="2" fill="#1B285B"/><rect x="25" y="124" width="850" height="3" rx="2" fill="url(#g)" filter="url(#f)"><animate attributeName="opacity" values=".25;1;.25" dur="1.8s" repeatCount="indefinite"/></rect>
+</svg>
