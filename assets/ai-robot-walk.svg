@@ -1,40 +1,100 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="title desc">
-<title id="title">AI Commit Agent walking robot</title><desc id="desc">A friendly humanoid robot walks at a steady pace with alternating legs, bending knees and opposite arm swings.</desc>
+<title id="title">Blue robot walking from left to right</title>
+<desc id="desc">A glossy blue friendly robot walks continuously from left to right with a complete alternating leg and arm walk cycle, knee bends, foot lift, body bounce and head movement.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070B2B"/><stop offset=".55" stop-color="#21105C"/><stop offset="1" stop-color="#071D42"/></linearGradient>
- <linearGradient id="shell" x2="1" y2="1"><stop stop-color="#FFF"/><stop offset=".5" stop-color="#B8E8FF"/><stop offset="1" stop-color="#6478FF"/></linearGradient>
- <linearGradient id="trim"><stop stop-color="#00F5FF"/><stop offset="1" stop-color="#A855F7"/></linearGradient>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#06102b"/><stop offset=".55" stop-color="#17104b"/><stop offset="1" stop-color="#062447"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5fdff"/><stop offset=".22" stop-color="#8de0ff"/><stop offset=".62" stop-color="#258bdf"/><stop offset="1" stop-color="#1645a8"/></linearGradient>
+ <linearGradient id="joint" x2="1" y2="1"><stop stop-color="#b9f4ff"/><stop offset="1" stop-color="#1761bb"/></linearGradient>
+ <linearGradient id="visor" x2="0" y2="1"><stop stop-color="#102b58"/><stop offset="1" stop-color="#06142f"/></linearGradient>
  <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="shadow"><feGaussianBlur stdDeviation="7"/></filter>
 </defs>
 <rect width="900" height="320" rx="24" fill="url(#bg)"/>
-<g opacity=".2" stroke="#42DFFF"><path d="M0 260H900M0 284H900M0 308H900M70 0V320M150 0V320M230 0V320M310 0V320M390 0V320M470 0V320M550 0V320M630 0V320M710 0V320M790 0V320M870 0V320"/></g>
-<g fill="none" stroke="#9B65FF" stroke-width="2"><path d="M38 65h120l22 22M742 48h110l18 18M770 245h90l20-20"/></g>
-<ellipse cx="450" cy="278" rx="74" ry="11" fill="#00DFFF" opacity=".22" filter="url(#glow)"/><path d="M330 278H570" stroke="#00E5FF" stroke-width="3" opacity=".65"/>
-<!-- legs: alternating hip swing; knees flex during the back swing -->
-<g transform="translate(438 204)">
- <animateTransform attributeName="transform" type="translate" values="438 204;438 204;438 204" dur="1.2s" repeatCount="indefinite"/>
+<g opacity=".17" stroke="#46cfff"><path d="M0 260H900M0 285H900M0 310H900M60 0V320M140 0V320M220 0V320M300 0V320M380 0V320M460 0V320M540 0V320M620 0V320M700 0V320M780 0V320M860 0V320"/></g>
+<path d="M30 266H870" stroke="#37dfff" stroke-width="2" opacity=".5"/>
+<g fill="none" stroke="#805dff" stroke-width="2" opacity=".8"><path d="M35 60h95l18 18M760 55h95l15 15M755 235h95l18-18"/></g>
+<text x="42" y="112" font-family="monospace" font-size="25" font-weight="700" fill="#55eaff" filter="url(#glow)">AI COMMIT AGENT</text>
+<text x="44" y="140" font-family="monospace" font-size="13" fill="#b8ccff">AUTONOMOUS COMMIT WORKFLOW</text>
+<text x="44" y="185" font-family="monospace" font-size="12" fill="#7fffe3">● SYSTEM ONLINE</text>
+<text x="44" y="208" font-family="monospace" font-size="12" fill="#b7a5ff">● ANALYZING GIT DIFF</text>
+<text x="44" y="231" font-family="monospace" font-size="12" fill="#ff8ce8">● GENERATING MESSAGE</text>
+<text x="700" y="112" font-family="monospace" font-size="16" font-weight="700" fill="#55eaff">ONE SKILL.</text>
+<text x="700" y="137" font-family="monospace" font-size="16" font-weight="700" fill="#b79aff">MULTIPLE AGENTS.</text>
+<text x="700" y="177" font-family="monospace" font-size="11" fill="#d8e7ff">CLAUDE · CURSOR · CODEX</text>
+<text x="700" y="198" font-family="monospace" font-size="11" fill="#d8e7ff">COPILOT · GEMINI</text>
+<!-- moving ground shadow -->
+<ellipse cx="450" cy="270" rx="48" ry="8" fill="#00cfff" opacity=".3" filter="url(#shadow)">
+ <animate attributeName="cx" values="145;750;145" dur="5s" repeatCount="indefinite"/>
+</ellipse>
+<!-- Whole robot translates across the scene; limbs animate around anatomical joints. -->
+<g>
+ <animateTransform attributeName="transform" type="translate" values="135 0;665 0;135 0" dur="5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.82;1" keySplines=".42 0 .58 1;.42 0 .58 1"/>
+ <!-- shadow/contact point -->
+ <ellipse cx="0" cy="267" rx="43" ry="7" fill="#00dfff" opacity=".25"/>
+ <!-- rear leg -->
+ <g transform="translate(-13 202)">
+  <animateTransform attributeName="transform" type="translate" values="-13 202;-13 202;-13 202" dur="1s" repeatCount="indefinite"/>
+  <g>
+   <animateTransform attributeName="transform" type="rotate" values="27; -27;27" dur="1s" repeatCount="indefinite"/>
+   <path d="M0 0L-2 31" stroke="url(#blue)" stroke-width="19" stroke-linecap="round"/>
+   <circle cx="-2" cy="31" r="9" fill="url(#joint)" stroke="#c9f7ff" stroke-width="2"/>
+   <g transform="translate(-2 31)">
+    <animateTransform attributeName="transform" type="rotate" values="-5;45;-5" dur="1s" repeatCount="indefinite"/>
+    <path d="M0 0L-5 31" stroke="url(#blue)" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-5 30l-9 8h-19q-6 0-4-7l7-12 18 2" fill="url(#blue)" stroke="#a9efff" stroke-width="2.5" stroke-linejoin="round"/>
+   </g>
+  </g>
+ </g>
+ <!-- front leg -->
+ <g transform="translate(13 202)">
+  <g>
+   <animateTransform attributeName="transform" type="rotate" values="-27;27;-27" dur="1s" repeatCount="indefinite"/>
+   <path d="M0 0L2 31" stroke="url(#blue)" stroke-width="20" stroke-linecap="round"/>
+   <circle cx="2" cy="31" r="9" fill="url(#joint)" stroke="#d5faff" stroke-width="2"/>
+   <g transform="translate(2 31)">
+    <animateTransform attributeName="transform" type="rotate" values="45;-5;45" dur="1s" repeatCount="indefinite"/>
+    <path d="M0 0L5 31" stroke="url(#blue)" stroke-width="16" stroke-linecap="round"/>
+    <path d="M5 30l9 8h19q6 0 4-7l-7-12-18 2" fill="url(#blue)" stroke="#a9efff" stroke-width="2.5" stroke-linejoin="round"/>
+   </g>
+  </g>
+ </g>
+ <!-- body and head bounce -->
  <g>
-  <animateTransform attributeName="transform" type="rotate" values="-25;25;-25" dur="1.2s" repeatCount="indefinite"/>
-  <path d="M0 0L0 34" stroke="#8BBEFF" stroke-width="20" stroke-linecap="round"/>
-  <circle cy="34" r="9" fill="#00DFFF" stroke="#EAFBFF" stroke-width="2"/>
-  <g transform="translate(0 34)"><animateTransform attributeName="transform" type="rotate" values="0;28;0" dur="1.2s" repeatCount="indefinite"/><path d="M0 0L7 35" stroke="url(#shell)" stroke-width="17" stroke-linecap="round"/><path d="M7 35l-12 7h-16q-5 0-4-6l5-8" fill="#A9DFFF" stroke="#00DFFF" stroke-width="3" stroke-linejoin="round"/></g>
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 -5;0 0" dur="1s" repeatCount="indefinite"/>
+  <!-- arms counter-swing to legs -->
+  <g transform="translate(-31 139)">
+   <animateTransform attributeName="transform" type="rotate" values="-25;25;-25" dur="1s" repeatCount="indefinite"/>
+   <path d="M0 0L-8 35" stroke="url(#blue)" stroke-width="17" stroke-linecap="round"/>
+   <circle cx="-8" cy="35" r="8" fill="url(#joint)"/>
+   <path d="M-8 35L-2 64" stroke="url(#blue)" stroke-width="14" stroke-linecap="round"/>
+   <path d="M-2 64l-8 9 12 4 8-8" fill="url(#blue)" stroke="#baf4ff" stroke-width="2"/>
+  </g>
+  <g transform="translate(31 139)">
+   <animateTransform attributeName="transform" type="rotate" values="25;-25;25" dur="1s" repeatCount="indefinite"/>
+   <path d="M0 0L8 35" stroke="url(#blue)" stroke-width="17" stroke-linecap="round"/>
+   <circle cx="8" cy="35" r="8" fill="url(#joint)"/>
+   <path d="M8 35L2 64" stroke="url(#blue)" stroke-width="14" stroke-linecap="round"/>
+   <path d="M2 64l8 9-12 4-8-8" fill="url(#blue)" stroke="#baf4ff" stroke-width="2"/>
+  </g>
+  <!-- compact rounded torso -->
+  <path d="M-31 127Q-31 115-19 113H19Q31 115 31 127L35 190Q35 202 23 205H-23Q-35 202-35 190Z" fill="url(#blue)" stroke="#d7f8ff" stroke-width="3"/>
+  <rect x="-23" y="143" width="46" height="37" rx="10" fill="#0b2550" stroke="#68eaff" stroke-width="2"/>
+  <path d="M-13 157h6m14 0h6" stroke="#75f4ff" stroke-width="5" stroke-linecap="round" filter="url(#glow)"/>
+  <path d="M-9 168q9 7 18 0" fill="none" stroke="#b8ffff" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="-12" y="187" width="24" height="6" rx="3" fill="#8a72ff"/>
+  <!-- neck, head and antenna -->
+  <rect x="-8" y="105" width="16" height="17" rx="6" fill="url(#joint)"/>
+  <g>
+   <animateTransform attributeName="transform" type="rotate" values="-2;2;-2" dur="1s" repeatCount="indefinite"/>
+   <path d="M0 53V42" stroke="#9eeaff" stroke-width="4" stroke-linecap="round"/>
+   <circle cx="0" cy="37" r="6" fill="#ff70dc" stroke="#fff" stroke-width="2" filter="url(#glow)"/>
+   <rect x="-39" y="53" width="78" height="58" rx="21" fill="url(#blue)" stroke="#e1faff" stroke-width="3"/>
+   <rect x="-30" y="64" width="60" height="38" rx="13" fill="url(#visor)" stroke="#52eaff" stroke-width="2"/>
+   <g fill="#68f4ff" filter="url(#glow)"><ellipse cx="-13" cy="81" rx="5" ry="8"/><ellipse cx="13" cy="81" rx="5" ry="8"/></g>
+   <path d="M-8 93q8 6 16 0" fill="none" stroke="#aaffff" stroke-width="2" stroke-linecap="round"/>
+   <path d="M-39 73h-7v20h7M39 73h7v20h-7" fill="#397fce" stroke="#9ceeff" stroke-width="2.5"/>
+  </g>
  </g>
 </g>
-<g transform="translate(462 204)">
- <g><animateTransform attributeName="transform" type="rotate" values="25;-25;25" dur="1.2s" repeatCount="indefinite"/>
-  <path d="M0 0L0 34" stroke="#B5DFFF" stroke-width="21" stroke-linecap="round"/><circle cy="34" r="10" fill="#00DFFF" stroke="#FFF" stroke-width="2"/>
-  <g transform="translate(0 34)"><animateTransform attributeName="transform" type="rotate" values="28;0;28" dur="1.2s" repeatCount="indefinite"/><path d="M0 0L-7 35" stroke="url(#shell)" stroke-width="18" stroke-linecap="round"/><path d="M-7 35l12 7h16q5 0 4-6l-5-8" fill="#D8F2FF" stroke="#00DFFF" stroke-width="3" stroke-linejoin="round"/></g>
- </g>
-</g>
-<!-- torso and head bounce slightly with each step -->
-<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 -3;0 0" dur="1.2s" repeatCount="indefinite"/>
- <!-- arms swing opposite to legs -->
- <g transform="translate(407 143)"><animateTransform attributeName="transform" type="rotate" values="18; -18;18" dur="1.2s" repeatCount="indefinite"/><path d="M0 0L-10 42" stroke="#7DA9FF" stroke-width="17" stroke-linecap="round"/><circle cx="-10" cy="42" r="9" fill="#00DFFF"/><path d="M-10 42L-1 72" stroke="url(#shell)" stroke-width="15" stroke-linecap="round"/><path d="M-1 72l8 4" stroke="#00EFFF" stroke-width="8" stroke-linecap="round"/></g>
- <g transform="translate(493 143)"><animateTransform attributeName="transform" type="rotate" values="-18;18;-18" dur="1.2s" repeatCount="indefinite"/><path d="M0 0L10 42" stroke="#B5DFFF" stroke-width="18" stroke-linecap="round"/><circle cx="10" cy="42" r="9" fill="#00DFFF"/><path d="M10 42L1 72" stroke="url(#shell)" stroke-width="16" stroke-linecap="round"/><path d="M1 72l-8 4" stroke="#00EFFF" stroke-width="8" stroke-linecap="round"/></g>
- <path d="M415 126Q415 117 427 117H473Q485 117 485 129L490 195Q490 207 478 210H422Q410 207 410 195Z" fill="url(#shell)" stroke="#E8FAFF" stroke-width="3"/>
- <rect x="424" y="145" width="52" height="43" rx="10" fill="#101A48" stroke="#00E5FF" stroke-width="2" filter="url(#glow)"/><path d="M435 164h10m10 0h10" stroke="#00F5FF" stroke-width="5" stroke-linecap="round"/><path d="M438 177q12 9 24 0" fill="none" stroke="#8BFFFF" stroke-width="3" stroke-linecap="round"/><rect x="437" y="193" width="26" height="8" rx="4" fill="url(#trim)"/>
- <rect x="441" y="108" width="18" height="15" rx="6" fill="#70CFFF"/><rect x="405" y="54" width="90" height="66" rx="23" fill="url(#shell)" stroke="#EAFBFF" stroke-width="3"/><rect x="415" y="66" width="70" height="43" rx="15" fill="#091536" stroke="#00E5FF" stroke-width="2" filter="url(#glow)"/><g fill="#00F5FF" filter="url(#glow)"><ellipse cx="435" cy="85" rx="6" ry="9"/><ellipse cx="465" cy="85" rx="6" ry="9"/></g><path d="M440 99q10 6 20 0" fill="none" stroke="#7CFFFF" stroke-width="2.5" stroke-linecap="round"/><path d="M450 54V42" stroke="#A9DFFF" stroke-width="5" stroke-linecap="round"/><circle cx="450" cy="37" r="7" fill="#FF63E6" stroke="#FFF" stroke-width="2" filter="url(#glow)"/><path d="M405 77h-9v24h9M495 77h9v24h-9" fill="#718EFF" stroke="#00E5FF" stroke-width="3"/>
-</g>
-<g font-family="monospace" fill="#EAFBFF"><text x="52" y="112" font-size="27" font-weight="700" fill="#49EFFF" filter="url(#glow)">AI COMMIT AGENT</text><text x="54" y="145" font-size="15" fill="#B8C8FF">AUTONOMOUS COMMIT WORKFLOW</text><text x="54" y="185" font-size="13" fill="#7FFFE3">● SYSTEM ONLINE</text><text x="54" y="210" font-size="13" fill="#B7A5FF">● ANALYZING GIT DIFF</text><text x="54" y="235" font-size="13" fill="#FF8CE8">● GENERATING MESSAGE</text><text x="650" y="112" font-size="17" font-weight="700" fill="#49EFFF">ONE SKILL.</text><text x="650" y="139" font-size="17" font-weight="700" fill="#B79AFF">MULTIPLE AGENTS.</text><text x="650" y="178" font-size="13" fill="#D8E7FF">CLAUDE · CURSOR · CODEX</text><text x="650" y="200" font-size="13" fill="#D8E7FF">COPILOT · GEMINI</text></g>
-<circle cx="450" cy="278" r="5" fill="#00F5FF" filter="url(#glow)"><animate attributeName="opacity" values=".25;1;.25" dur="1s" repeatCount="indefinite"/></circle>
+<circle cx="450" cy="267" r="4" fill="#00f5ff" filter="url(#glow)"><animate attributeName="opacity" values=".2;1;.2" dur="1s" repeatCount="indefinite"/></circle>
 </svg>
