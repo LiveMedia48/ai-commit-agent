@@ -2,7 +2,9 @@
 
 **Stop writing bad commit messages. Let AI do it.**
 
-AI Commit Agent is a lightweight AI skill that reads your staged Git diff and writes a clean, conventional commit message for you. No API keys or extra dependencies are required by this skill.
+AI Commit Agent is a lightweight, portable Agent Skill that analyzes Git changes and generates clean, concise Conventional Commit messages. It is designed for Claude Code, Cursor, OpenAI Codex, GitHub Copilot, Gemini CLI, and other compatible AI agents.
+
+No LiveMedia48 API key or extra runtime dependency is required. The AI agent you use provides the model.
 
 ## ✨ Why?
 
@@ -10,22 +12,66 @@ AI Commit Agent is a lightweight AI skill that reads your staged Git diff and wr
 - Write consistent Conventional Commit messages
 - Make code reviews and debugging easier
 - Keep commit messages concise and meaningful
+- Reuse the same workflow across supported AI coding agents
 
 ## 🚀 Quick Start
 
+Clone the repository:
+
 ```bash
-# 1. Clone this repo
 git clone https://github.com/LiveMedia48/ai-commit-agent.git
-
-# 2. Copy the skill to your Claude Code skills directory
-mkdir -p ~/.claude/skills
-cp -r ai-commit-agent/skills/ai-commit ~/.claude/skills/
-
-# 3. Open your project in Claude Code and ask:
-# "Commit my changes"
+cd ai-commit-agent
 ```
 
-The skill reads your staged changes first (`git diff --staged`), then falls back to the unstaged diff if the staged diff is empty.
+### Install for your AI agent
+
+Choose the matching command for the agent you use. Run it from inside the cloned repository.
+
+**Claude Code**
+```bash
+mkdir -p ~/.claude/skills
+cp -r .claude/skills/ai-commit ~/.claude/skills/
+```
+
+**Cursor**
+```bash
+mkdir -p ~/.cursor/skills
+cp -r .cursor/skills/ai-commit ~/.cursor/skills/
+```
+
+**OpenAI Codex**
+```bash
+mkdir -p ~/.agents/skills
+cp -r .agents/skills/ai-commit ~/.agents/skills/
+```
+
+**GitHub Copilot (VS Code)**
+```bash
+mkdir -p ~/.copilot/skills
+cp -r .github/skills/ai-commit ~/.copilot/skills/
+```
+
+**Gemini CLI**
+```bash
+mkdir -p ~/.gemini/skills
+cp -r .gemini/skills/ai-commit ~/.gemini/skills/
+```
+
+You can also install the corresponding skill folder inside your project using the same agent-specific directory (for example, `.claude/skills/`, `.cursor/skills/`, `.agents/skills/`, `.github/skills/`, or `.gemini/skills/`).
+
+Other agents that implement the open Agent Skills format may also support the `.agents/skills/` version. Check the target agent's documentation for its supported skill location and compatibility.
+
+## 🧭 Use
+
+Open your project with the selected AI coding agent and ask:
+
+```text
+Commit my changes
+```
+
+The skill reads staged changes first using `git diff --staged`. If there are no staged changes, it checks `git diff`.
+
+It then classifies the change, selects a suitable scope, and returns a Conventional Commit message.
 
 ## 🎬 Demo
 
@@ -38,11 +84,23 @@ feat(auth): add JWT token refresh endpoint
 
 ## 📦 What's Inside
 
-| File | Purpose |
+| Path | Purpose |
 |------|---------|
-| `skills/ai-commit/SKILL.md` | Instructions for the AI agent |
-| `examples/sample-output.md` | Sample diffs and generated commit messages |
+| `skills/ai-commit/SKILL.md` | Main source skill |
+| `.claude/skills/ai-commit/` | Claude Code |
+| `.cursor/skills/ai-commit/` | Cursor |
+| `.agents/skills/ai-commit/` | OpenAI Codex and compatible agents |
+| `.github/skills/ai-commit/` | GitHub Copilot |
+| `.gemini/skills/ai-commit/` | Gemini CLI |
+| `examples/sample-output.md` | Sample diffs and generated messages |
 | `LICENSE` | MIT license |
+
+## ⚙️ Requirements and Notes
+
+- A supported AI coding agent is required.
+- The agent must support Agent Skills or its documented equivalent.
+- This repository provides instructions; it does not run as a standalone app or make Git commits by itself.
+- The skill generates a commit message. Review it and run `git commit` yourself unless your agent is separately authorized to execute Git commands.
 
 ## 🤝 Contributing
 
